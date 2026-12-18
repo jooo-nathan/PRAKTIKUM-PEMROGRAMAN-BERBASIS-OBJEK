@@ -1,3 +1,4 @@
+package interfacelatihan3;
 public class Rektor {
 
     public void beriSertifikatCumlaude(ICumlaude mahasiswaCumlaude) {

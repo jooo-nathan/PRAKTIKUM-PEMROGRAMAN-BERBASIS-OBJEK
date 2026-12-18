@@ -1,3 +1,4 @@
+package interfacelatihan3;
 public class PascaSarjana extends Mahasiswa implements ICumlaude, IBerprestasi {
 
     public PascaSarjana(String nama) {
@@ -24,3 +25,4 @@ public class PascaSarjana extends Mahasiswa implements ICumlaude, IBerprestasi {
         System.out.println("Saya menerbitkan artikel di jurnal INTERNASIONAL");
     }
 }
+

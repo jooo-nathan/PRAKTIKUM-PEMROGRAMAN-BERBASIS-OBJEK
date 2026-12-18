@@ -1,3 +1,4 @@
+package interfacelatihan;
 public class Mahasiswa {
     protected String nama;
 
@@ -7,6 +8,6 @@ public class Mahasiswa {
 
     public void kuliahDiKampus() {
         System.out.println("Aku mahasiswa, namaku " + this.nama);
-        System.out.println("Aku kuliah di kampus.");
+        System.out.println("Aku berkuliah di kampus.");
     }
 }

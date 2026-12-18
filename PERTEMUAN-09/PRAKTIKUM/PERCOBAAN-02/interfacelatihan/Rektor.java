@@ -1,3 +1,4 @@
+package interfacelatihan;
 public class Rektor {
     public void beriSertifikatCumlaude(ICumlaude mahasiswaCumlaude) {
         System.out.println("Saya REKTOR, memberikan sertifikat cumlaude.");
@@ -5,6 +6,7 @@ public class Rektor {
 
         mahasiswaCumlaude.lulus();
         mahasiswaCumlaude.meraihIPKTinggi();
+        //mahasiswaCumlaude.kuliahDiKampus();
 
         System.out.println("----------------------------------------------------");
     }

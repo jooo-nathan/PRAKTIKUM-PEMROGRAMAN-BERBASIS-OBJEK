@@ -1,3 +1,4 @@
+package interfacelatihan;
 public class Sarjana extends Mahasiswa implements ICumlaude {
     public Sarjana(String nama) {
         super(nama);
